@@ -1,6 +1,6 @@
 #include <iostream>
 
-class Calculator {
+class calculator {
 private:
     int memory = 0;
 public:
